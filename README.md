@@ -1,4 +1,5 @@
 Executive Summary
+
 This study examines 2,000 records in the Kaggle Lung Cancer Risk Factors and Survival Dataset, spanning diagnosis years 2015–2026. Its purpose is to identify descriptive associations between recorded survival and clinical, demographic, behavioral, and treatment variables, not to establish clinical causation. Overall, 37.8% of records are marked as surviving and average recorded survival duration is 31.8 months. Cancer stage is the clearest unadjusted separator: recorded survival falls from 69.8% in Stage I to 5.5% in Stage IV. An engineered severity grouping yields 48.8 versus 13.0 average survival months. The results support prioritizing stage-aware descriptive reporting and data-quality checks; they do not support treatment-effect claims or individual patient predictions.
 
 Background and Problem
